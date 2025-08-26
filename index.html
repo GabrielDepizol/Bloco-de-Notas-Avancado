@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloco de Notas Avançado</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="container">
+    <header>
+      <h1>Bloco de Notas Avançado</h1>
+    </header>
+
+    <section class="bloco">
+      <h2>Anotação Principal</h2>
+      <textarea id="nota-principal" placeholder="Digite sua anotação aqui..."></textarea>
+      <div class="acoes">
+        <button id="btn-exportar" class="btn azul">Exportar .txt</button>
+        <button id="btn-limpar" class="btn vermelho">Limpar</button>
+      </div>
+    </section>
+
+    <section class="bloco">
+      <h2>Rascunho (SessionStorage)</h2>
+      <textarea id="rascunho" placeholder="Escreva algo rápido aqui..."></textarea>
+      <div class="acoes">
+        <button id="btn-limpar-rascunho" class="btn vermelho">Limpar Rascunho</button>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
